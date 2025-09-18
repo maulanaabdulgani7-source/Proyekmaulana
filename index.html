@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+    <title>Agenda Pimpinan</title>
+    <style>
+      body { font-family: Arial; margin: 40px; }
+      table { border-collapse: collapse; width: 100%; }
+      th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+      th { background: #f2f2f2; }
+      input, textarea { width: 100%; margin: 4px 0; }
+      button { margin-top: 8px; }
+    </style>
+  </head>
+  <body>
+    <h2>Agenda Pimpinan</h2>
+    <form id="agendaForm">
+      <label>Tanggal: <input type="date" name="tanggal" required></label><br>
+      <label>Waktu: <input type="time" name="waktu" required></label><br>
+      <label>Agenda: <input type="text" name="agenda" required></label><br>
+      <label>Tempat: <input type="text" name="tempat"></label><br>
+      <label>Keterangan: <textarea name="keterangan"></textarea></label><br>
+      <button type="submit">Tambah Agenda</button>
+    </form>
+    <hr>
+    <h3>Daftar Agenda</h3>
+    <table id="agendaTable">
+      <thead>
+        <tr>
+          <th>Tanggal</th><th>Waktu</th><th>Agenda</th><th>Tempat</th><th>Keterangan</th><th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <?!= include('Agenda.js') ?>
+  </body>
+</html>
